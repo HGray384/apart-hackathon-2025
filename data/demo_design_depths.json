@@ -1,0 +1,16 @@
+{
+  "rna_respiratory": {
+    "n_min_70": 615098578858
+  },
+  "rna_enteric": {
+    "n_min_70": 1366716356
+  },
+  "dna": {
+    "n_min_70": null
+  },
+  "unknown": {
+    "n_min_70_median": 1468503240,
+    "n_min_70_robust": 499450511585,
+    "frac_reached": 0.672
+  }
+}

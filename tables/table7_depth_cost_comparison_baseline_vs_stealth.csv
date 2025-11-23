@@ -1,0 +1,4 @@
+scenario,n_min_70,log10_n_min_70,cost_per_sample_2025,annual_cost_per_site_2025,target_reached,note
+unknown_median,1933891750.0,9.28643216070179,1020.2512875,53053.06695,True,
+unknown_robust,615098578858.0,11.788944723618055,276944.36048609996,14401106.745277198,True,
+stealth,,,,,False,not reached on grid (up to 10^12 reads)

@@ -59,7 +59,7 @@ race_cohorts: dict[str, dict[str, int]] = {
 }
 
 
-digit_extractor = re.compile("\d+")
+digit_extractor = re.compile(r"\d+")
 
 for race, cohort_dict in race_cohorts.items():
     with open(prevalence_data_filename(f"{race}.csv")) as inf:

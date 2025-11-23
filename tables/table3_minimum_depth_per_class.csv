@@ -1,0 +1,4 @@
+class,n_min_70,log10_n_min_70,target_gamma_week,I_star,T,target_reached,note
+DNA,,,0.7,0.01,100,False,not reached on grid (up to 10^12 reads)
+RNA_enteric,1701254279.0,9.230769230551584,0.7,0.01,100,True,
+RNA_respiratory,701703828670.0,11.846153846153609,0.7,0.01,100,True,

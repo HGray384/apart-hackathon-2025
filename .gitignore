@@ -144,6 +144,18 @@ settings.json
 
 # Model output
 fits.tsv
+fits_summary.tsv
+fits_with_na_type.tsv
+input.tsv
 fig/*
 
 figures/*.png
+
+# Cache directory for RA samples
+cache/
+
+# Development notes (implementation comparison/summary)
+IMPLEMENTATION_COMPARISON.md
+IMPLEMENTATION_SUMMARY.md
+DELIVERABLES.md
+OWID_COST_MODEL_README.md

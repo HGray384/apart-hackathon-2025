@@ -205,11 +205,11 @@ class Variable:
 
     def _parse_date(self, date: str, start_or_end: str) -> datetime.date:
         y, m, d = None, None, None
-        if y_match := re.findall("^(\d\d\d\d)$", date):
+        if y_match := re.findall(r"^(\d\d\d\d)$", date):
             (y,) = y_match
-        elif ym_match := re.findall("^(\d\d\d\d)-(\d\d)$", date):
+        elif ym_match := re.findall(r"^(\d\d\d\d)-(\d\d)$", date):
             ((y, m),) = ym_match
-        elif ymd_match := re.findall("^(\d\d\d\d)-(\d\d)-(\d\d)$", date):
+        elif ymd_match := re.findall(r"^(\d\d\d\d)-(\d\d)-(\d\d)$", date):
             ((y, m, d),) = ymd_match
         else:
             raise Exception("Unknown date format %s" % date)
