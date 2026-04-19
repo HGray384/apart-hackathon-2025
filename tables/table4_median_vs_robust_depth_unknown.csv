@@ -1,2 +1,2 @@
 target,n_min_median_70,n_min_95th_70,log10_n_min_median_70,log10_n_min_95th_70,frac_reached,max_depth_evaluated
-"single-week 70% detection at 1.0% incidence, T=100",1933891750.0,615098578858.0,9.28643216070179,11.788944723618055,0.6302,1000000000000
+"single-week 70% detection at 1.0% incidence, T=100",2072921779.0,659318827133.0,9.316582914448128,11.819095477386702,0.6515,1000000000000

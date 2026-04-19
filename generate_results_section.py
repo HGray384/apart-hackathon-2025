@@ -44,7 +44,7 @@ from scipy.stats import binom
 # Global parameters
 T = 100  # Detection threshold
 I_STAR = 0.01  # 1% prevalence
-SIGMA_DISP = 0.5  # Overdispersion parameter on logit scale (Grimm-style)
+SIGMA_DISP = 0.0  # Overdispersion disabled to match Stan binomial_logit model
 FREQ_PER_WEEK = 1.0  # 1 sample per week
 GAMMA_WEEK = 0.7  # 70% single-week detection target
 GAMMA_CUM = 0.95  # 95% cumulative detection target (optional)
